@@ -1,0 +1,29 @@
+name: imist
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/msys2
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - pytorch-cuda=11.8
+  - numpy
+  - transformers
+  - datasets
+  - scikit-learn
+  - matplotlib
+  - openai
+  - faiss-gpu
+  - pip:
+    - tqdm
+    - jsonlines
+    - accelerate
+    - nltk
+    - detoxify
+    - art
+    - textwrap3
